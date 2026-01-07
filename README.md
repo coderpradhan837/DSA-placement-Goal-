@@ -171,14 +171,6 @@
 <hr/>
 
 <h2>📺 BEST YOUTUBE RESOURCES</h2>
-
-<ul>
-<li>▶️ <b>Love Babbar – Arrays</b><br/>
-https://www.youtube.com/playlist?list=PLDdcY4olLQk3zG-972eMoDJHLIz3FiGA6</li>
-
-<li>▶️ <b>Love Babbar – Strings</b><br/>
-https://www.youtube.com/playlist?list=PLDdcY4olLQk0A0o2U0fOUjmO2v3X6GOxX</li>
-
 <li>▶️ <b>Striver – Arrays & Kadane</b><br/>
 https://www.youtube.com/watch?v=BxgMeSMT6ok</li>
 
