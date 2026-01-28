@@ -1,0 +1,99 @@
+Absolutely 👍
+नीचे मैं **आपके पूरे doubt को interview-style questions** में convert कर रहा हूँ — **exact वही चीज़ें जो interviewer पूछ सकता है**, साथ में **short, correct answers** भी दे रहा हूँ।
+
+---
+
+## 🔹 Interview Question 1
+
+**Q:**
+Why does your C++ program read only 5 integers even when you enter more numbers in the input?
+
+**A:**
+Because the `for` loop runs only 5 times, so `cin` is called only 5 times. Any extra input remains in the input buffer and is ignored.
+
+---
+
+## 🔹 Interview Question 2
+
+**Q:**
+Can a C++ program restrict the user from typing more input than required?
+
+**A:**
+No. A C++ program cannot control the keyboard input. It can only control how much input it reads.
+
+---
+
+## 🔹 Interview Question 3
+
+**Q:**
+What happens to extra input values entered by the user?
+
+**A:**
+Extra values stay in the input buffer and are not processed unless another `cin` statement reads them.
+
+---
+
+## 🔹 Interview Question 4
+
+**Q:**
+Why do we need to press space or Enter while entering multiple integers?
+
+**A:**
+Because `cin` uses whitespace (space, tab, newline) as a delimiter to separate input values.
+
+---
+
+## 🔹 Interview Question 5
+
+**Q:**
+How does `cin` know where one integer ends and the next begins?
+
+**A:**
+`cin` identifies integers using whitespace separators such as space or newline.
+
+---
+
+## 🔹 Interview Question 6
+
+**Q:**
+Is it possible to take multiple integers in a single line in C++?
+
+**A:**
+Yes. We can take them in one line using `cin` with spaces or by using `getline()` with `stringstream`.
+
+---
+
+## 🔹 Interview Question 7
+
+**Q:**
+What is the difference between `cin` and `getline()`?
+
+**A:**
+`cin` reads formatted input and stops at whitespace, whereas `getline()` reads the entire line including spaces.
+
+---
+
+## 🔹 Interview Question 8
+
+**Q:**
+If the user enters more inputs than required, how can the program handle it?
+
+**A:**
+The program can ignore extra inputs or clear the input buffer, but it cannot stop the user from typing them.
+
+---
+
+## 🔹 Interview Question 9
+
+**Q:**
+Why is input validation important in real-world programs?
+
+**A:**
+To ensure correct data is processed and to avoid unexpected behavior caused by invalid or extra input.
+
+---
+
+## 🔥 One-Line Strong Closing Answer (Placement Ready)
+
+> In C++, input control depends on how many times the input stream is read, not on how much the user types.
+
