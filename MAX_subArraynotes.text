@@ -1,0 +1,108 @@
+
+=========================================================
+        MAXIMUM SUBARRAY SUM NOTES
+        (Brute Force vs Kadane Algorithm)
+=========================================================
+
+PROBLEM:
+Find the maximum sum of a contiguous subarray.
+
+
+---------------------------------------------------------
+1) BRUTE FORCE APPROACH
+---------------------------------------------------------
+
+Definition:
+Brute force method checks ALL possible subarrays and
+returns the maximum sum among them.
+
+Concept:
+- Pick every index as starting point
+- Extend subarray till end
+- Calculate sum for each subarray
+- Track maximum sum
+
+Logic:
+for(st = 0 → n)
+   for(end = st → n)
+       sum += arr[end]
+
+Time Complexity  : O(n²)
+Space Complexity : O(1)
+
+Why use?
+✔ Easy to understand
+✔ Good for beginners
+✔ Works for small arrays
+
+Drawback:
+❌ Slow for large input (n = 100000 → very slow)
+
+Example:
+[3, -4, 5]
+Subarrays:
+[3], [3,-4], [3,-4,5], [-4], [-4,5], [5]
+
+
+---------------------------------------------------------
+2) KADANE'S ALGORITHM (Optimized)
+---------------------------------------------------------
+
+Definition:
+Kadane’s algorithm is a greedy method that finds the
+maximum subarray sum in ONE PASS by discarding
+negative cumulative sums.
+
+Main Idea:
+Negative sum will never help in future.
+So RESET when sum becomes negative.
+
+Concept:
+currSum += arr[i]
+
+if(currSum < 0)
+    currSum = 0   // reset
+
+Logic:
+- Add current element
+- Update maxSum
+- If sum becomes negative → restart
+
+Time Complexity  : O(n)
+Space Complexity : O(1)
+
+Why use?
+✔ Very fast
+✔ Handles large input
+✔ Interview favorite
+✔ Real-world efficient
+
+Advantage:
+Only one loop needed
+
+
+---------------------------------------------------------
+3) DIFFERENCE SUMMARY
+---------------------------------------------------------
+
+Brute Force:
+   Try everything (slow)
+
+Kadane:
+   Skip bad parts (smart + fast)
+
+Complexity:
+   Brute  → O(n²)
+   Kadane → O(n)
+
+
+---------------------------------------------------------
+4) MEMORY TRICK
+---------------------------------------------------------
+
+Negative → Reset
+Positive → Add
+Track → Maximum
+
+=========================================================
+*/
